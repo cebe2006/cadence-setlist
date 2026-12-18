@@ -1,0 +1,2450 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Cadence — Fine Dining Setlist · Christmas Edition</title>
+    <!-- Google Fonts: Playfair Display, Plus Jakarta Sans, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* =====================================================================
+           DESIGN TOKENS — Velvet Crimson & Champagne Gold Glassmorphism
+           ===================================================================== */
+        :root {
+            --bg-base: #0a0607;
+            --bg-gradient:
+                radial-gradient(ellipse 80% 55% at 12% 8%, rgba(158, 27, 50, 0.34) 0%, transparent 60%),
+                radial-gradient(ellipse 70% 50% at 88% 12%, rgba(8, 23, 19, 0.85) 0%, transparent 62%),
+                radial-gradient(ellipse 65% 55% at 50% 95%, rgba(43, 9, 16, 0.70) 0%, transparent 65%),
+                linear-gradient(160deg, #0a0607 0%, #2b0910 48%, #081713 100%);
+            --glass-bg: rgba(24, 12, 16, 0.62);
+            --glass-bg-elevated: rgba(32, 14, 20, 0.84);
+            --glass-border: rgba(229, 192, 123, 0.22);
+            --glass-border-subtle: rgba(255, 245, 235, 0.10);
+            --glass-highlight: inset 0 1px 0 rgba(255, 240, 220, 0.08);
+            --text-primary: #faf5ee;
+            --text-secondary: rgba(245, 235, 224, 0.72);
+            --text-muted: rgba(229, 192, 123, 0.68);
+            --gold: #e5c07b;
+            --gold-bright: #f3d69c;
+            --gold-soft: rgba(229, 192, 123, 0.14);
+            --crimson: #9e1b32;
+            --crimson-bright: #be2440;
+            --crimson-deep: #3d0a14;
+            --emerald: #081713;
+            --emerald-text: #8ce0c3;
+            --emerald-bg: rgba(13, 43, 34, 0.65);
+            --emerald-border: rgba(140, 224, 195, 0.28);
+            --chord-color: #e5c07b;
+            --chord-bg: rgba(158, 27, 50, 0.28);
+            --chord-border: rgba(229, 192, 123, 0.28);
+            --section-color: #f3d69c;
+            --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.55);
+            --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.40);
+            --snow-opacity: 0.45;
+            --snow-color: #ffffff;
+        }
+
+        [data-theme="light"] {
+            --bg-base: #f7f2ea;
+            --bg-gradient:
+                radial-gradient(ellipse 80% 55% at 15% 10%, rgba(158, 27, 50, 0.10) 0%, transparent 60%),
+                radial-gradient(ellipse 70% 50% at 88% 15%, rgba(229, 192, 123, 0.22) 0%, transparent 62%),
+                linear-gradient(160deg, #faf6ef 0%, #f3ece0 55%, #f7efe8 100%);
+            --glass-bg: rgba(255, 251, 245, 0.78);
+            --glass-bg-elevated: rgba(255, 252, 248, 0.94);
+            --glass-border: rgba(158, 27, 50, 0.18);
+            --glass-border-subtle: rgba(61, 10, 20, 0.10);
+            --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+            --text-primary: #241015;
+            --text-secondary: rgba(58, 28, 35, 0.76);
+            --text-muted: rgba(158, 27, 50, 0.72);
+            --gold: #a67c2e;
+            --gold-bright: #8c651d;
+            --gold-soft: rgba(166, 124, 46, 0.12);
+            --crimson: #9e1b32;
+            --crimson-bright: #b8213b;
+            --crimson-deep: #5e0f1e;
+            --emerald: #174033;
+            --emerald-text: #174f3c;
+            --emerald-bg: rgba(23, 79, 60, 0.10);
+            --emerald-border: rgba(23, 79, 60, 0.24);
+            --chord-color: #7c1326;
+            --chord-bg: rgba(158, 27, 50, 0.09);
+            --chord-border: rgba(158, 27, 50, 0.24);
+            --section-color: #966e22;
+            --shadow-lg: 0 20px 50px rgba(61, 10, 20, 0.14);
+            --shadow-md: 0 10px 30px rgba(61, 10, 20, 0.09);
+            --snow-opacity: 0.24;
+            --snow-color: #c8a25a;
+        }
+
+        /* =====================================================================
+           BASE & RESET (No forced scroll-behavior: smooth for iPad Safari fix)
+           ===================================================================== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+        html, body {
+            min-height: 100%;
+            width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-base);
+            background-image: var(--bg-gradient);
+            background-attachment: fixed;
+            color: var(--text-primary);
+            scroll-behavior: auto;
+        }
+
+        body {
+            padding-bottom: 120px;
+            transition: background-color 0.35s ease, color 0.35s ease;
+        }
+
+        /* Ambient blurred glow orbs */
+        .orb {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(85px);
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.42;
+        }
+        .orb-1 {
+            width: 340px; height: 340px;
+            top: -80px; left: -60px;
+            background: #6b1020;
+        }
+        .orb-2 {
+            width: 300px; height: 300px;
+            top: 12%; right: -80px;
+            background: #081713;
+        }
+        .orb-3 {
+            width: 360px; height: 360px;
+            bottom: -90px; left: 30%;
+            background: #2b0910;
+        }
+        [data-theme="light"] .orb { opacity: 0.14; }
+
+        /* Subtle ambient snowfall canvas */
+        #snowCanvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            opacity: var(--snow-opacity);
+            transition: opacity 0.4s ease;
+        }
+        #snowCanvas.hidden {
+            opacity: 0;
+        }
+
+        /* Reusable Glass Surface */
+        .glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--shadow-md), var(--glass-highlight);
+        }
+
+        /* =====================================================================
+           TOP NAVIGATION BAR
+           ===================================================================== */
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 12px 16px;
+            background: var(--glass-bg-elevated);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--glass-border);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+        }
+
+        .topbar-left, .topbar-right {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.08;
+        }
+
+        .brand-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.38rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .brand-title .sparkle {
+            color: var(--gold);
+            font-size: 0.92rem;
+        }
+
+        .brand-subtitle {
+            font-size: 0.65rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--gold);
+            margin-top: 2px;
+        }
+
+        .icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            height: 40px;
+            min-width: 40px;
+            padding: 0 11px;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border-subtle);
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-primary);
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.84rem;
+            font-weight: 600;
+            transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+        }
+
+        [data-theme="light"] .icon-btn {
+            background: rgba(158, 27, 50, 0.05);
+        }
+
+        .icon-btn:hover {
+            border-color: var(--gold);
+            background: var(--gold-soft);
+        }
+
+        .icon-btn:active {
+            transform: scale(0.95);
+        }
+
+        .icon-btn.active {
+            background: var(--gold-soft);
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+
+        /* =====================================================================
+           SETLIST DRAWER (Slide-over)
+           ===================================================================== */
+        .drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.58);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            z-index: 60;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.28s ease;
+        }
+
+        .drawer-backdrop.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .drawer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            width: min(370px, 92vw);
+            z-index: 70;
+            display: flex;
+            flex-direction: column;
+            background: var(--glass-bg-elevated);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-right: 1px solid var(--glass-border);
+            box-shadow: var(--shadow-lg);
+            transform: translateX(-104%);
+            transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .drawer.open {
+            transform: translateX(0);
+        }
+
+        .drawer-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 18px 14px;
+            border-bottom: 1px solid var(--glass-border-subtle);
+        }
+
+        .drawer-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        .drawer-tools {
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            border-bottom: 1px solid var(--glass-border-subtle);
+        }
+
+        .cat-tabs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+            padding: 4px;
+            border-radius: 12px;
+            background: rgba(0, 0, 0, 0.24);
+            border: 1px solid var(--glass-border-subtle);
+        }
+
+        [data-theme="light"] .cat-tabs {
+            background: rgba(158, 27, 50, 0.06);
+        }
+
+        .cat-tab {
+            padding: 7px 6px;
+            border-radius: 9px;
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            font-family: inherit;
+            font-size: 0.74rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .cat-tab.active {
+            background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+            color: #faf5ee;
+            box-shadow: 0 3px 10px rgba(158, 27, 50, 0.35);
+        }
+
+        .search-wrap {
+            position: relative;
+        }
+
+        .search-wrap svg {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+            pointer-events: none;
+        }
+
+        .input {
+            width: 100%;
+            padding: 10px 14px;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border-subtle);
+            background: rgba(0, 0, 0, 0.22);
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 0.9rem;
+            outline: none;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        [data-theme="light"] .input {
+            background: rgba(255, 255, 255, 0.85);
+        }
+
+        .input:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px var(--gold-soft);
+        }
+
+        .search-wrap .input {
+            padding-left: 38px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 11px 16px;
+            border-radius: 12px;
+            border: 1px solid rgba(229, 192, 123, 0.35);
+            background: linear-gradient(135deg, var(--crimson-bright) 0%, var(--crimson-deep) 100%);
+            color: #faf5ee;
+            font-family: inherit;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(158, 27, 50, 0.38);
+            transition: transform 0.15s ease, filter 0.2s ease;
+        }
+
+        .btn-primary:hover { filter: brightness(1.08); }
+        .btn-primary:active { transform: scale(0.97); }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 10px 14px;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border);
+            background: transparent;
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 0.86rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: var(--gold-soft);
+            border-color: var(--gold);
+        }
+
+        .song-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 12px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .song-item {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 12px 13px;
+            border-radius: 14px;
+            border: 1px solid var(--glass-border-subtle);
+            background: rgba(255, 255, 255, 0.03);
+            cursor: pointer;
+            transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
+        }
+
+        .song-item:hover {
+            border-color: var(--glass-border);
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        .song-item.active {
+            border-color: var(--gold);
+            background: linear-gradient(135deg, rgba(158, 27, 50, 0.34), rgba(229, 192, 123, 0.10));
+        }
+
+        .song-item-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .song-item-title {
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+            line-height: 1.3;
+        }
+
+        .song-item-meta {
+            font-size: 0.74rem;
+            color: var(--text-secondary);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .mini-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px 7px;
+            border-radius: 999px;
+            font-size: 0.66rem;
+            font-weight: 600;
+            background: var(--gold-soft);
+            color: var(--gold);
+            border: 1px solid rgba(229, 192, 123, 0.24);
+        }
+
+        .cat-badge-christmas {
+            background: rgba(158, 27, 50, 0.28);
+            color: var(--gold-bright);
+            border-color: rgba(229, 192, 123, 0.32);
+        }
+
+        .cat-badge-non {
+            background: var(--emerald-bg);
+            color: var(--emerald-text);
+            border-color: var(--emerald-border);
+        }
+
+        .song-item-actions {
+            display: flex;
+            gap: 4px;
+            flex-shrink: 0;
+        }
+
+        .tiny-btn {
+            width: 30px;
+            height: 30px;
+            border-radius: 9px;
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--text-secondary);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.18s ease, color 0.18s ease;
+        }
+
+        .tiny-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--gold);
+        }
+
+        .tiny-btn.danger:hover {
+            background: rgba(190, 36, 64, 0.25);
+            color: #ff9eb0;
+        }
+
+        .drawer-footer {
+            padding: 12px 16px;
+            border-top: 1px solid var(--glass-border-subtle);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .reset-link {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            font-family: inherit;
+            font-size: 0.76rem;
+            font-weight: 500;
+            cursor: pointer;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .reset-link:hover { color: var(--gold); }
+
+        /* =====================================================================
+           MAIN SONG VIEW
+           ===================================================================== */
+        .stage {
+            position: relative;
+            z-index: 2;
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 18px 16px 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .song-header {
+            border-radius: 22px;
+            padding: 20px 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .song-title-block h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(1.48rem, 4vw, 2.15rem);
+            font-weight: 700;
+            line-height: 1.18;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .song-artist {
+            font-size: 0.96rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+
+        .badges-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 12px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            background: var(--gold-soft);
+            color: var(--gold-bright);
+            border: 1px solid rgba(229, 192, 123, 0.30);
+        }
+
+        .badge-subtle {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-secondary);
+            border-color: var(--glass-border-subtle);
+        }
+
+        /* Controls Bar */
+        .controls-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--glass-border-subtle);
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .control-label {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--text-muted);
+            margin-right: 2px;
+        }
+
+        .step-btn {
+            height: 36px;
+            min-width: 36px;
+            padding: 0 11px;
+            border-radius: 10px;
+            border: 1px solid var(--glass-border);
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 0.92rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.12s ease, background 0.2s ease, border-color 0.2s ease;
+        }
+
+        [data-theme="light"] .step-btn {
+            background: rgba(158, 27, 50, 0.06);
+        }
+
+        .step-btn:hover {
+            border-color: var(--gold);
+            background: var(--gold-soft);
+        }
+
+        .step-btn:active { transform: scale(0.94); }
+
+        .transpose-readout {
+            min-width: 78px;
+            text-align: center;
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: var(--gold-bright);
+            padding: 6px 10px;
+            border-radius: 10px;
+            background: rgba(158, 27, 50, 0.28);
+            border: 1px solid rgba(229, 192, 123, 0.25);
+        }
+
+        /* Pinned Unique Chords Bar */
+        .chords-strip-wrap {
+            border-radius: 18px;
+            padding: 12px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .chords-strip-label {
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--text-muted);
+        }
+
+        .chords-strip {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding-bottom: 4px;
+            scrollbar-width: thin;
+            scrollbar-color: rgba(229, 192, 123, 0.35) transparent;
+        }
+
+        .chord-chip {
+            flex: 0 0 auto;
+            padding: 7px 13px;
+            border-radius: 11px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--chord-color);
+            background: var(--chord-bg);
+            border: 1px solid var(--chord-border);
+            letter-spacing: 0.01em;
+        }
+
+        /* Chord & Lyric Sheet */
+        .sheet-card {
+            border-radius: 22px;
+            padding: 22px 20px;
+            overflow-x: auto;
+        }
+
+        .sheet-content {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 16px;
+            line-height: 1.55;
+            white-space: pre;
+            color: var(--text-primary);
+            min-width: max-content;
+        }
+
+        .sheet-line {
+            min-height: 1.35em;
+        }
+
+        .sheet-line.section {
+            display: inline-block;
+            margin-top: 1.2em;
+            margin-bottom: 0.35em;
+            padding: 3px 11px;
+            border-radius: 999px;
+            background: var(--gold-soft);
+            border: 1px solid rgba(229, 192, 123, 0.32);
+            color: var(--section-color);
+            font-weight: 700;
+            font-size: 0.80em;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .sheet-line.section:first-child { margin-top: 0; }
+
+        .sheet-line.chords {
+            color: var(--chord-color);
+            font-weight: 700;
+        }
+
+        .sheet-line.lyrics {
+            color: var(--text-primary);
+            font-weight: 400;
+            margin-bottom: 0.32em;
+        }
+
+        .sheet-line.blank { height: 0.7em; }
+
+        .chord-token {
+            display: inline-block;
+            color: var(--chord-color);
+            background: var(--chord-bg);
+            border: 1px solid var(--chord-border);
+            border-radius: 6px;
+            padding: 0 3px;
+            line-height: 1.28;
+        }
+
+        /* =====================================================================
+           FLOATING AUTO-SCROLL BAR
+           ===================================================================== */
+        .scroll-dock {
+            position: fixed;
+            bottom: 18px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 50;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 16px;
+            border-radius: 999px;
+            width: min(94vw, 520px);
+            background: var(--glass-bg-elevated);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--shadow-lg), var(--glass-highlight);
+        }
+
+        .play-btn {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            border: 1px solid rgba(229, 192, 123, 0.45);
+            background: linear-gradient(135deg, var(--crimson-bright) 0%, var(--crimson-deep) 100%);
+            color: #faf5ee;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            flex-shrink: 0;
+            box-shadow: 0 6px 20px rgba(158, 27, 50, 0.55);
+            transition: transform 0.15s ease, filter 0.2s ease;
+        }
+
+        .play-btn:hover { filter: brightness(1.1); }
+        .play-btn:active { transform: scale(0.93); }
+
+        .speed-wrap {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            min-width: 110px;
+        }
+
+        .speed-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+
+        .speed-val {
+            color: var(--gold-bright);
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 700;
+        }
+
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 100%;
+            height: 5px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.16);
+            outline: none;
+        }
+
+        [data-theme="light"] input[type="range"] {
+            background: rgba(158, 27, 50, 0.18);
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--gold);
+            border: 2px solid var(--crimson-deep);
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+        }
+
+        .top-btn {
+            height: 38px;
+            padding: 0 13px;
+            border-radius: 999px;
+            border: 1px solid var(--glass-border-subtle);
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+
+        .top-btn:hover {
+            border-color: var(--gold);
+            background: var(--gold-soft);
+        }
+
+        /* =====================================================================
+           MODAL (Add / Edit Song) & TOAST
+           ===================================================================== */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.68);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            z-index: 90;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        .modal-backdrop.open { display: flex; }
+
+        .modal {
+            width: min(620px, 100%);
+            max-height: 90vh;
+            overflow-y: auto;
+            border-radius: 22px;
+            padding: 22px;
+            background: var(--glass-bg-elevated);
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .modal-header h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.35rem;
+            color: var(--gold);
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .form-field {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .form-field.full { grid-column: 1 / -1; }
+
+        .form-field label {
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-muted);
+        }
+
+        textarea.input {
+            min-height: 210px;
+            resize: vertical;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85rem;
+            line-height: 1.5;
+            white-space: pre;
+        }
+
+        .modal-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-top: 4px;
+        }
+
+        .modal-actions .btn-primary {
+            width: auto;
+            padding: 10px 22px;
+        }
+
+        .toast {
+            position: fixed;
+            top: 76px;
+            right: 16px;
+            z-index: 120;
+            padding: 10px 16px;
+            border-radius: 12px;
+            background: var(--glass-bg-elevated);
+            border: 1px solid var(--gold);
+            color: var(--text-primary);
+            font-size: 0.84rem;
+            font-weight: 600;
+            box-shadow: var(--shadow-md);
+            opacity: 0;
+            transform: translateY(-10px);
+            pointer-events: none;
+            transition: opacity 0.25s ease, transform 0.25s ease;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 640px) {
+            .form-grid { grid-template-columns: 1fr; }
+            .song-header { padding: 16px; }
+            .sheet-card { padding: 16px 14px; }
+            .controls-bar { justify-content: flex-start; }
+            .brand-subtitle { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Ambient blurred glow orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Subtle Snowfall Overlay -->
+    <canvas id="snowCanvas"></canvas>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- Top Navigation Bar -->
+    <header class="topbar">
+        <div class="topbar-left">
+            <button id="openDrawerBtn" class="icon-btn" aria-label="Buka Setlist" title="Setlist">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="15" y2="18"></line>
+                </svg>
+                <span>Setlist</span>
+            </button>
+            <div class="brand">
+                <span class="brand-title">Cadence <span class="sparkle">✦</span></span>
+                <span class="brand-subtitle">Fine Dining Setlist · Christmas Edition</span>
+            </div>
+        </div>
+        <div class="topbar-right">
+            <button id="fontDownBtn" class="icon-btn" aria-label="Perkecil teks" title="Perkecil Teks">A−</button>
+            <button id="fontUpBtn" class="icon-btn" aria-label="Perbesar teks" title="Perbesar Teks">A+</button>
+            <button id="snowToggleBtn" class="icon-btn active" aria-label="Toggle Snowfall" title="Efek Salju">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="2" x2="12" y2="22"></line>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                    <line x1="19.07" y1="4.93" x2="4.93" y2="19.07"></line>
+                </svg>
+            </button>
+            <button id="themeToggleBtn" class="icon-btn" aria-label="Toggle Theme" title="Ganti Tema">
+                <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                </svg>
+                <svg id="themeIconMoon" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Collapsible Setlist Drawer -->
+    <div id="drawerBackdrop" class="drawer-backdrop"></div>
+    <aside id="setlistDrawer" class="drawer" aria-label="Daftar Lagu">
+        <div class="drawer-header">
+            <span class="drawer-title">Setlist Cadence</span>
+            <button id="closeDrawerBtn" class="icon-btn" aria-label="Tutup Setlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="drawer-tools">
+            <!-- Category Filter Tabs -->
+            <div class="cat-tabs" role="tablist" aria-label="Filter Kategori">
+                <button class="cat-tab active" data-cat="Semua">Semua</button>
+                <button class="cat-tab" data-cat="Christmas">Christmas</button>
+                <button class="cat-tab" data-cat="Non-Christmas">Non-Christmas</button>
+            </div>
+            <div class="search-wrap">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input id="searchInput" type="text" class="input" placeholder="Cari lagu atau artis...">
+            </div>
+            <button id="addSongBtn" class="btn-primary">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+                + Tambah Lagu Baru
+            </button>
+        </div>
+        <div id="songList" class="song-list"></div>
+        <div class="drawer-footer">
+            <span id="songCountLabel" style="font-size:0.75rem;color:var(--text-secondary);">10 lagu</span>
+            <button id="resetDefaultsBtn" class="reset-link">Reset ke Default</button>
+        </div>
+    </aside>
+
+    <!-- Main Song Performance Stage -->
+    <main class="stage">
+        <!-- Song Header Card -->
+        <section class="glass song-header">
+            <div class="song-title-block">
+                <h1 id="songTitle">Have Yourself A Merry Little Christmas</h1>
+                <div id="songArtist" class="song-artist">Misc Christmas</div>
+            </div>
+            <div class="badges-row">
+                <span id="songCategoryBadge" class="badge cat-badge-christmas">Christmas</span>
+                <span id="songKeyBadge" class="badge">Key: C</span>
+                <span id="songCapoBadge" class="badge badge-subtle">No Capo</span>
+                <span id="songBpmBadge" class="badge badge-subtle" style="display:none;"></span>
+                <span id="songNotesBadge" class="badge badge-subtle">Tuning: E A D G B E</span>
+            </div>
+            <!-- Transpose Controls Bar -->
+            <div class="controls-bar">
+                <div class="control-group">
+                    <span class="control-label">Transpose</span>
+                    <button id="transposeDownBtn" class="step-btn" aria-label="Turunkan nada">−</button>
+                    <span id="transposeValue" class="transpose-readout">Original</span>
+                    <button id="transposeResetBtn" class="step-btn" style="font-size:0.78rem;">Reset</button>
+                    <button id="transposeUpBtn" class="step-btn" aria-label="Naikkan nada">+</button>
+                </div>
+                <div class="control-group">
+                    <button id="editCurrentSongBtn" class="step-btn" style="font-size:0.78rem;">Edit Lirik / Chord</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pinned Unique Chords Bar -->
+        <section class="glass chords-strip-wrap">
+            <div class="chords-strip-label">Chord unik dalam lagu ini</div>
+            <div id="uniqueChordsStrip" class="chords-strip"></div>
+        </section>
+
+        <!-- Chord & Lyric Sheet -->
+        <section class="glass sheet-card">
+            <div id="sheetContent" class="sheet-content"></div>
+        </section>
+    </main>
+
+    <!-- Floating Auto-Scroll Dock -->
+    <nav class="scroll-dock" aria-label="Kontrol Auto-Scroll">
+        <button id="autoScrollBtn" class="play-btn" aria-label="Play/Pause Auto-Scroll" title="Play / Pause (Space)">
+            <svg id="playIcon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="7 4 20 12 7 20 7 4"></polygon>
+            </svg>
+            <svg id="pauseIcon" style="display:none;" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+                <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+            </svg>
+        </button>
+        <div class="speed-wrap">
+            <div class="speed-top">
+                <span>Auto-Scroll</span>
+                <span id="speedValue" class="speed-val">1.0x</span>
+            </div>
+            <input id="speedSlider" type="range" min="0.3" max="5.0" step="0.1" value="1.0" aria-label="Kecepatan Auto-Scroll">
+        </div>
+        <button id="scrollTopBtn" class="top-btn" aria-label="Ke Atas">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="18 15 12 9 6 15"></polyline>
+            </svg>
+            Ke Atas
+        </button>
+    </nav>
+
+    <!-- Add / Edit Song Modal -->
+    <div id="songModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal">
+            <div class="modal-header">
+                <h2 id="modalTitle">Tambah Lagu Baru</h2>
+                <button id="closeModalBtn" class="icon-btn" aria-label="Tutup Modal">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <form id="songForm">
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="inputTitle">Judul Lagu</label>
+                        <input id="inputTitle" class="input" type="text" required placeholder="Contoh: Silent Night">
+                    </div>
+                    <div class="form-field">
+                        <label for="inputArtist">Artis</label>
+                        <input id="inputArtist" class="input" type="text" placeholder="Contoh: Misc Christmas">
+                    </div>
+                    <div class="form-field">
+                        <label for="inputCategory">Kategori</label>
+                        <select id="inputCategory" class="input">
+                            <option value="Christmas">Christmas</option>
+                            <option value="Non-Christmas">Non-Christmas</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="inputKey">Key Asli</label>
+                        <input id="inputKey" class="input" type="text" placeholder="Contoh: C, Db, G">
+                    </div>
+                    <div class="form-field">
+                        <label for="inputCapo">Capo</label>
+                        <input id="inputCapo" class="input" type="text" placeholder="Contoh: No Capo / Capo 2nd fret">
+                    </div>
+                    <div class="form-field">
+                        <label for="inputBpm">BPM (Opsional)</label>
+                        <input id="inputBpm" class="input" type="text" placeholder="Contoh: 84 BPM">
+                    </div>
+                    <div class="form-field full">
+                        <label for="inputNotes">Catatan / Tuning</label>
+                        <input id="inputNotes" class="input" type="text" value="Tuning: E A D G B E">
+                    </div>
+                    <div class="form-field full">
+                        <label for="inputContent">Chord &amp; Lirik</label>
+                        <textarea id="inputContent" class="input" required placeholder="[Verse 1]&#10;C        Am7       Dm7      G7&#10;(Tempel lirikmu di sini)"></textarea>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button id="cancelModalBtn" type="button" class="btn-secondary">Batal</button>
+                    <button type="submit" class="btn-primary">Simpan Lagu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            'use strict';
+
+            // =================================================================
+            // 1. DEFAULT SETLIST (10 Songs — Chord Charts & Metadata)
+            //    Paste full lyrics anytime via "Edit Lirik / Chord"
+            // =================================================================
+            const DEFAULT_SONGS = [
+                {
+                    id: 'song-1',
+                    title: 'Have Yourself A Merry Little Christmas',
+                    artist: 'Misc Christmas',
+                    category: 'Christmas',
+                    key: 'C',
+                    capo: 'No Capo',
+                    bpm: '',
+                    notes: 'Tuning: E A D G B E',
+                    content: `[Verse 1]
+C       (Am7)   Dm7           G7
+Have yourself a merry little Christmas,
+C       (Am7)     Dm7   G7
+Let your heart be light
+C        Am7      Dm7              G7     E7    A7  Dm7  G7
+From now on, our troubles will be out of sight
+
+[Verse 2]
+C       (Am7)    Dm7            G7
+Have yourself a merry little Christmas
+C       (Am7)      Dm7   G7
+Make the Yuletide gay
+C        Am7      Dm7               E7   Am    C7
+From now on, our troubles will be miles away
+
+[Bridge]
+Fmaj7   Fm(maj7)    C/E         Am7b5
+Here we are, as in olden days
+        Dm7      G7  C       Am7
+Happy golden days of yore
+F#m7b5    B7              Em      G/D
+Faithful friends who are dear to us
+         D7sus4   D7   Gsus2sus4  G7
+Gather near to us once more
+
+[Verse 3]
+C        (Am7)        Dm7           G7
+Through the years, we all will be together
+C      (Am7) Dm7   G7
+If the fates allow
+C      Am7     Dm7           E7      Am     C7
+Hang a shining star upon the highest bough
+
+[Outro 1]
+    Fmaj7           Dm7        G7      C       C7
+And have yourself a merry little Christmas now
+
+[Interlude]
+Fmaj7   Fm(maj7)  C/E     Am7b5
+
+Dm7     G7        C       Am7
+
+F#m7b5    B7              Em      G/D
+Faithful friends who are dear to us
+         D7sus4   D7   Gsus2sus4  G7
+Gather near to us once more
+
+[Verse 3]
+C        (Am7)        Dm7           G7
+Through the years, we all will be together
+C      (Am7) Dm7   G7
+If the fates allow
+C      Am7     Dm7           E7      Am     C7
+Hang a shining star upon the highest bough
+
+[Outro 2]
+    Fmaj7           Dm7         G7       C      Am7   Dm7   G7#5   Cmaj9
+And have yourself a merry little Christmas now`
+                },
+                {
+                    id: 'song-2',
+                    title: 'Mistletoe',
+                    artist: 'Justin Bieber',
+                    category: 'Christmas',
+                    key: 'G',
+                    capo: 'Capo 2',
+                    bpm: '',
+                    notes: 'Tuning: E A D G B E',
+                    content: `[Verse 1]
+G  -  D  -  Em  -  C   (2x)
+
+[Chorus]
+G                D
+                 Em
+              C`
+                },
+                {
+                    id: 'song-3',
+                    title: 'O Holy Night',
+                    artist: 'Boyce Avenue',
+                    category: 'Christmas',
+                    key: 'C',
+                    capo: 'No Capo',
+                    bpm: '',
+                    notes: 'Tuning: E A D G B E | Key C (Db original)',
+                    content: `[Intro]
+| C  | F/A  G/B | C  | F/C  G/D |
+
+[Verse]
+     C     C/E       F                  C
+O, holy night, the stars are brightly shining
+    Am   C/E            G   Dm/G     C   F/A  G/B
+It is the night of the dear Savior's birth
+C              C/E     F              C
+Long lay the world in sin and error, pining
+    Am    Em/B            B7           Em
+'Til He appeared and the soul felt its worth
+
+[Pre-chorus]
+G              G7      C
+A thrill of hope, the weary world rejoices
+    G            G7  C                  C  C  B
+For yonder breaks a new and glorious morn'
+
+[Chorus]
+    Am            Em
+Oh, Fall on your knees
+    Dm              Am     G/B
+Oh, hear the angel voices
+     C  G       G/F  C/E    F
+Oh, niiiiiight di - vine
+    C/G  G                 C
+Oh, night when Christ was born
+
+| C  | G |
+
+C              C/E     F              C
+Long lay the world in sin and error, pining
+    Am    Em/B            B7           Em
+'Til He appeared and the soul felt its worth
+
+[Pre-chorus]
+  G            G7      C
+A thrill of hope, the weary world rejoices
+     G        G7   C                  C  C  B
+For yonder breaks a new and glorious morn'
+
+[Chorus]
+    Am             Em
+Oh, Fall on your knees
+    Dm              Am    G/B
+Oh, hear the angel voices
+     C  G       G/F  C/E    F
+Oh, niiiiiiight di -  vine
+    C/G   G                C
+Oh, night when Christ was born
+
+[Outro]
+    G   G/F    C/E  Fmaj9
+Oh, night    diviiiiiiiine
+    C         G    C
+Oh, night oh night divine`
+                },
+                {
+                    id: 'song-4',
+                    title: 'Hallelujah',
+                    artist: 'Jeff Buckley',
+                    category: 'Christmas',
+                    key: 'Db',
+                    capo: 'Capo 1',
+                    bpm: '69 BPM',
+                    notes: 'Tuning: E A D G B E',
+                    content: `[Intro]
+C   Am   C   Am
+
+[Verse 1]
+        C                     Am
+Well, I heard there was a secret chord
+    C                          Am
+David played, and it pleased the Lord
+      F                   G            C        G
+But you don't really care for music, do you?
+      C                      F           G
+Well, it goes like this, the fourth, the fifth
+   Am               F
+Minor fall and the major lift
+    G             E7           Am
+The baffled king composing hallelujah
+
+[Chorus]
+    F            Am          F        C   G   C       Am  C  Am
+Hallelujah, hallelujah, Hallelujah, halleluuuuujah
+
+[Verse 2]
+   C                     Am
+But baby, I've been here before
+   C                                 Am
+I've seen this room and I've walked this floor
+    F              G            C   G
+I used to live alone before I knew ya
+    C                 F            G
+And I've seen your flag on the marble arch
+    Am                 F
+And love is not a victory march
+       G              E7          Am
+It's a cold and it's a broken hallelujah
+
+[Chorus]
+    F           Am           F       C    G    C     Am  C  Am
+Hallelujah, hallelujah, Hallelujah, halleluuuujah
+
+[Verse 3]
+        C                            Am
+Well, there was a time when you let me know
+       C                Am
+Whats really going on below
+        F                G           C       G
+But now you never show that to me, do ya?
+      C             F        G
+But remember when I moved in new
+    Am                    F
+And the holy dove was moving too
+     G              E7           Am
+And every breath we drew was hallelujah
+
+[Chorus]
+     F           Am          F       C   G   C       Am  C  Am
+Hallelujah, hallelujah, Hallelujah, halleluuuujah`
+                },
+                {
+                    id: 'song-5',
+                    title: "It's The Most Wonderful Time Of The Year",
+                    artist: 'Andy Williams',
+                    category: 'Christmas',
+                    key: 'D',
+                    capo: 'No Capo',
+                    bpm: '',
+                    notes: 'Key: D -> Eb | Tuning: E A D G B E',
+                    content: `[Verse]
+         D              Em   A       D   (Bm  Em  A)
+It's the most wonderful time of the year
+         Em          A
+With the kids jingle belling
+    D                       G         Gm
+And everyone telling you, "Be of good cheer!"
+         D              Em   A       D   (Bm  Em  A)
+It's the most wonderful time of the year
+
+[Verse 2]
+         D            Em     A   D   (Bm  Em  A)
+It's the hap-happiest season of all
+           Em       A            D
+With those holiday greetings and gay happy meetings
+     G               Gm
+When friends come to call
+         D            Em     A   D   D7
+It's the hap-happiest season of all
+
+[Bridge]
+            G
+There'll be parties for hosting
+    D            Bm
+Marshmallows for toasting
+    Em        A         D
+And caroling out in the snow
+            Gm
+There'll be scary ghost stories
+    F
+And tales of the glories of
+Gm                      A    A7
+Christmases long, long ago
+
+[Verse]
+         D              Em   A       D   (Bm  Em  A)
+It's the most wonderful time of the year
+            Em          A
+There'll be much mistle-toeing
+    D                           G              Gm
+And hearts will be glowing when loved ones are near
+         D              Em   A       D   (Bm  Em  A)
+It's the most wonderful time of the year
+
+[Bridge]
+            G
+There'll be parties for hosting
+    D            Bm
+Marshmallows for toasting
+    Em        A         D
+And caroling out in the snow
+            Gm
+There'll be scary ghost stories
+    F
+And tales of the glories of
+Gm                      A    A7
+Christmases long, long ago
+
+[Outro]
+         D              Em   A       D   (Bm  Em  A)
+It's the most wonderful time of the year
+            Em          A
+There'll be much mistle-toeing
+    D                           G             
+And hearts will be glowing when loved ones are near
+      D       Em         A     
+It's the most wonderful time
+      D       Em         A
+Yes, the most wonderful time
+      D       Em       A            D
+Oh, the most wonderful time of the yeah`
+                },
+                {
+                    id: 'song-6',
+                    title: "It's Beginning To Look A Lot Like Christmas",
+                    artist: 'Michael Bublé',
+                    category: 'Christmas',
+                    key: 'E',
+                    capo: 'Capo 2',
+                    bpm: '94 BPM',
+                    notes: 'Tuning: E A D G B E | Em/B: x22003',
+                    content: `[Verse]
+       D                  G          D
+It's beginning to look a lot like Christmas
+ D     F#       G   B7
+Everywhere you go
+        Em                   A7      D           Bm
+Take a look in the five-and-ten, Listening once again
+       A               E           A7
+With candy canes and silver lanes aglow
+
+[Verse]
+       D                  G          D
+It's beginning to look a lot like Christmas
+ D        F#     G   B7
+Toys in every store
+         Em                A7           D              B7
+But the prettiest sight to see, Is the holly that will be
+      Em/B  A       D
+On your own front door
+
+[Bridge]
+    F#
+A pair of hop-along boots And a pistol that shoots
+        Bm       F#      Bm
+Is the wish of Barny and Ben
+    E
+Dolls that'll talk and will go for a walk
+        A         E7      A7
+Is the hope for Janice and Jen
+    A
+And mom and dad can hardly wait for school to start again!
+
+[Verse]
+       D                  G          D
+It's beginning to look a lot like Christmas
+  D     F#     G   B7
+Everywhere you go
+               Em               A7       D                 B7
+Now there's a tree in the Grand Hotel, One in the park as well
+      A                 E              A7
+The sturdy kind that doesn't mind the snow
+
+[Verse]
+       D                  G          D
+It's beginning to look a lot like Christmas
+D           F#       G   B7
+Soon the bells will start
+         Em                       A7      D                     B7
+And the thing that will make them ring, Is the carol that you sing
+       Em/B  A       D
+Right within your heart
+
+[Interlude]
+D     G       D
+
+D     F#      G   B7
+
+Em    A7      D   B7
+
+Em/B  A       D
+
+
+[Outro]
+       D                  G          D
+It's beginning to look a lot like Christmas
+D        F#      G   B7 -> abis itu slow
+Toys in every store
+          Em               A7      D                 B7
+But the prettiest sight to see, Is the holly that will be
+       Em/B  A       F#m  B
+On your own front door
+            Em    A       D
+Sure it's Christmas once more`
+                },
+                {
+                    id: 'song-7',
+                    title: 'Christmas Day',
+                    artist: 'Foster',
+                    category: 'Christmas',
+                    key: 'F',
+                    capo: 'Capo 1',
+                    bpm: '',
+                    notes: 'Handwritten chord progression chart',
+                    content: `[Intro]
+F - Dm - Gm7 - C7
+
+[Verse 1]
+F - Dm - Gm7 - C7  (2x)
+
+[Bridge]
+Am - Dm7 - A# - A#m - Gm7 - C7
+
+[Reff]
+A# - F - A# - F - A# - F - Dm7 - Gm7 C7
+
+[Verse 2]
+F - Dm - Gm7 - C7  (2x)
+
+[Bridge]
+Am - Dm7 - A# - A#m - Gm7 - C7
+
+[Interlude]
+Verse + Bridge + Reff
+
+[Verse 3]
+F - Dm - Gm7 - C7  (2x)
+
+[Bridge]
+Am - Dm7 - A# - A#m - Gm7 - C7
+
+[Coda]
+F - Dm7 - Gm7 - C7 - F`
+                },
+                {
+                    id: 'song-8',
+                    title: 'The First Noel',
+                    artist: 'Misc Christmas',
+                    category: 'Christmas',
+                    key: 'G',
+                    capo: 'No Capo',
+                    bpm: '84 BPM',
+                    notes: 'Tuning: E A D G B E',
+                    content: `[Verse 1]
+    G       D
+The First Noel
+    C          G
+the Angels did say
+       C   
+Was to certain poor
+G/B          C         D    G
+shepherds in fields as they lay
+    G           D
+In fields where they 
+    C             G
+lay keeping their sheep
+     C             G/B        C    D   G
+On a cold winter's night that was so deep
+
+[Chorus]
+ G       D    C    G
+Noel, Noel, Noel, Noel
+C           G/B     C  D  G
+Born is the King of Israel!
+
+[Verse 2 - 6]
+G   D   |   C   G   |   C   G/B   C   D   G
+(Repeat Verse & Chorus pattern)`
+                },
+                {
+                    id: 'song-9',
+                    title: 'Feliz Navidad',
+                    artist: 'José Feliciano',
+                    category: 'Christmas',
+                    key: 'G',
+                    capo: 'No Capo',
+                    bpm: '150 BPM',
+                    notes: 'Tuning: E A D G B E',
+                    content: `[Intro]
+G   C   D   G   (x2)
+
+[Verse]
+N.C.     C     D   
+Feliz Navidad
+         G
+Feliz Navidad
+         C               D           G  (2 kali)
+Feliz Navidad, prospero año y felicidad 
+
+[Chorus]
+N.C.               C
+I wanna wish you a merry Christmas
+D                  G
+I wanna wish you a merry Christmas
+Em                 C
+I wanna wish you a merry Christmas
+         D7            G   (2 kali)
+From the bottom of my heart`
+                },
+                {
+                    id: 'song-10',
+                    title: 'Beauty And The Beast',
+                    artist: 'Celine Dion',
+                    category: 'Non-Christmas',
+                    key: 'E',
+                    capo: 'No Capo',
+                    bpm: '',
+                    notes: 'Transpose -3 | Tuning: E A D G B E',
+                    content: `[Intro / Em* Run]
+e|------------|-7-8----7-|------------|-10---------|
+B|-------8----|------10--|-8---8------|-------8----|
+G|----0---0---|----------|---0--0-----|----0---0---|
+
+[Verse 1]
+E               A
+Tale as old as time
+E              B 
+True as it can be
+ C#m*         G#m
+Barely even friends
+               A    
+Then somebody bends
+    B
+Unexpectedly
+
+[Verse 2]
+ E               A
+Just a little change
+ E                 B
+Small to say the least
+               C#m  
+Both a little scared
+             A   
+Neither one prepared
+ B             G
+Beauty and the Beast
+
+[Interlude]
+              G#m  A
+Ever just the same
+            G#m  A
+Ever a surprise
+           G#m  
+Ever as before
+                  A
+And ever just as sure
+                D    B
+As the sun will rise
+
+[Verse 4]
+E    A
+E    B
+C#m* G#m
+A    D   B
+
+[Verse 5 / Outro]
+E    A
+E    B
+C#m  A   B   E
+C#m  A   B   E`
+                }
+            ];
+
+            // =================================================================
+            // 2. STATE & STORAGE (STORAGE_KEY = "cadence_setlist_v3")
+            // =================================================================
+            const STORAGE_KEY = 'cadence_setlist_v3';
+            const PREFS_KEY = 'cadence_prefs_v3';
+
+            let songs = loadSongs();
+            let currentSongId = songs[0] ? songs[0].id : null;
+            let activeCategory = 'Semua';
+            let transposeSteps = 0;
+            let fontSize = 16;
+            let editingSongId = null;
+            let snowEnabled = true;
+
+            // Auto-scroll state
+            let isScrolling = false;
+            let scrollSpeed = 1.0;
+            let scrollRafId = null;
+            let lastFrameTime = null;
+            let scrollAccumulator = 0;
+
+            function loadSongs() {
+                try {
+                    const raw = localStorage.getItem(STORAGE_KEY);
+                    if (raw) {
+                        const parsed = JSON.parse(raw);
+                        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+                    }
+                } catch (e) { /* ignore storage errors */ }
+                return JSON.parse(JSON.stringify(DEFAULT_SONGS));
+            }
+
+            function saveSongs() {
+                try {
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(songs));
+                } catch (e) { /* ignore */ }
+            }
+
+            function loadPrefs() {
+                try {
+                    const raw = localStorage.getItem(PREFS_KEY);
+                    if (raw) {
+                        const p = JSON.parse(raw);
+                        if (p.theme === 'light' || p.theme === 'dark') applyTheme(p.theme, false);
+                        if (typeof p.fontSize === 'number') fontSize = Math.min(28, Math.max(12, p.fontSize));
+                        if (typeof p.snowEnabled === 'boolean') snowEnabled = p.snowEnabled;
+                    }
+                } catch (e) { /* ignore */ }
+            }
+
+            function savePrefs() {
+                try {
+                    localStorage.setItem(PREFS_KEY, JSON.stringify({
+                        theme: document.documentElement.getAttribute('data-theme') || 'dark',
+                        fontSize,
+                        snowEnabled
+                    }));
+                } catch (e) { /* ignore */ }
+            }
+
+            // =================================================================
+            // 3. REAL-TIME TRANSPOSE ENGINE
+            //    Supports: maj7, m7b5, sus2sus4, dim, add9, D7Madd9, D6/9,
+            //              Em7-5, Fm(maj7), G7#5, Cmaj9, slash chords, (Am7)
+            // =================================================================
+            const NOTE_TO_INDEX = {
+                'C': 0, 'B#': 0,
+                'C#': 1, 'Db': 1,
+                'D': 2,
+                'D#': 3, 'Eb': 3,
+                'E': 4, 'Fb': 4,
+                'F': 5, 'E#': 5,
+                'F#': 6, 'Gb': 6,
+                'G': 7,
+                'G#': 8, 'Ab': 8,
+                'A': 9,
+                'A#': 10, 'Bb': 10,
+                'B': 11, 'Cb': 11
+            };
+            const SHARP_SCALE = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+            const FLAT_SCALE  = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
+            const FLAT_KEYS = new Set([1, 3, 5, 8, 10]);
+
+            function getPrimaryKeyRoot(keyStr) {
+                if (!keyStr) return 'C';
+                const match = keyStr.match(/^([A-G][#b]?)/);
+                return match ? match[1] : 'C';
+            }
+
+            function shouldUseFlats(keyStr, steps) {
+                const root = getPrimaryKeyRoot(keyStr);
+                const idx = NOTE_TO_INDEX[root];
+                if (idx === undefined) return false;
+                const targetIdx = (idx + steps + 120) % 12;
+                if (FLAT_KEYS.has(targetIdx)) return true;
+                if (targetIdx === 6 && root.includes('b')) return true;
+                return false;
+            }
+
+            function transposeNote(note, steps, useFlats) {
+                const idx = NOTE_TO_INDEX[note];
+                if (idx === undefined) return note;
+                const next = (idx + steps + 120) % 12;
+                return useFlats ? FLAT_SCALE[next] : SHARP_SCALE[next];
+            }
+
+            // Matches complex jazz suffixes, optional parenthesized chords, and optional slash bass note
+            const CHORD_CORE_RE = /^([(\[]?)([A-G][#b]?)((?:maj|min|m|dim|aug|sus|add|M|\+|-|°|\*|\(|\)|[0-9]|b5|#5|b9|#9|#11|b13)*)(?:\/([A-G][#b]?))?([)\]]?)$/;
+
+            function isChordToken(rawToken) {
+                if (!rawToken || rawToken === '|' || rawToken === '-' || rawToken === '.' || rawToken === 'N.C.') return false;
+                // Numeric slash extensions like D6/9, G6/9
+                if (/^([(\[]?)([A-G][#b]?)([0-9a-zA-Z+\-()]*\/[0-9]+)([)\]]?)$/.test(rawToken)) return true;
+                const m = rawToken.match(CHORD_CORE_RE);
+                if (!m) return false;
+                const suffix = m[3] || '';
+                const bass = m[4] || '';
+                return Boolean(suffix || bass || m[1] || m[5] || /^[A-G][#b]?$/.test(rawToken));
+            }
+
+            function transposeChordToken(token, steps, useFlats) {
+                if (steps === 0) return token;
+                const extSlashMatch = token.match(/^([(\[]?)([A-G][#b]?)([0-9a-zA-Z+\-()]*\/[0-9]+)([)\]]?)$/);
+                if (extSlashMatch) {
+                    const [, open, root, rest, close] = extSlashMatch;
+                    return open + transposeNote(root, steps, useFlats) + rest + close;
+                }
+                const m = token.match(CHORD_CORE_RE);
+                if (!m) return token;
+                const [, open, root, suffix, bass, close] = m;
+                const newRoot = transposeNote(root, steps, useFlats);
+                const newBass = bass ? '/' + transposeNote(bass, steps, useFlats) : '';
+                return open + newRoot + suffix + newBass + close;
+            }
+
+            function transposeKeyLabel(keyStr, steps) {
+                if (!keyStr || steps === 0) return keyStr || 'C';
+                const useFlats = shouldUseFlats(keyStr, steps);
+                return keyStr.replace(/\b([A-G][#b]?)(?=\b|\s|\))/g, (match) => transposeNote(match, steps, useFlats));
+            }
+
+            function isSectionHeader(line) {
+                return /^\[[A-Za-z0-9][A-Za-z0-9\s\-\/\*]*\]$/.test(line.trim());
+            }
+
+            function isChordLine(line) {
+                const trimmed = line.trim();
+                if (!trimmed || isSectionHeader(trimmed)) return false;
+                if (trimmed.includes('|-') || trimmed.startsWith('e|') || trimmed.startsWith('B|') || trimmed.startsWith('G|')) return false;
+                const tokens = trimmed.split(/\s+/).filter(Boolean);
+                if (tokens.length === 0) return false;
+                let chordHits = 0, meaningful = 0;
+                for (const tok of tokens) {
+                    if (tok === '|' || tok === '-' || tok === '(2x)' || tok === '(x2)') continue;
+                    meaningful++;
+                    if (isChordToken(tok)) chordHits++;
+                }
+                return meaningful > 0 && (chordHits / meaningful) >= 0.6;
+            }
+
+            function escapeHtml(str) {
+                return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            }
+
+            function formatAndTransposeChordLine(line, steps, useFlats, uniqueSet) {
+                return line.replace(/(\S+)/g, (tok) => {
+                    if (tok === '|') return '<span style="opacity:0.45;">|</span>';
+                    if (!isChordToken(tok)) return escapeHtml(tok);
+                    const transposed = transposeChordToken(tok, steps, useFlats);
+                    const cleaned = transposed.replace(/^[(\[]+|[)\]]+$/g, '');
+                    if (cleaned) uniqueSet.add(cleaned);
+                    return `<span class="chord-token">${escapeHtml(transposed)}</span>`;
+                });
+            }
+
+            // =================================================================
+            // 4. DOM REFERENCES & RENDERING
+            // =================================================================
+            const el = {
+                songTitle: document.getElementById('songTitle'),
+                songArtist: document.getElementById('songArtist'),
+                songCategoryBadge: document.getElementById('songCategoryBadge'),
+                songKeyBadge: document.getElementById('songKeyBadge'),
+                songCapoBadge: document.getElementById('songCapoBadge'),
+                songBpmBadge: document.getElementById('songBpmBadge'),
+                songNotesBadge: document.getElementById('songNotesBadge'),
+                transposeValue: document.getElementById('transposeValue'),
+                uniqueChordsStrip: document.getElementById('uniqueChordsStrip'),
+                sheetContent: document.getElementById('sheetContent'),
+                songList: document.getElementById('songList'),
+                songCountLabel: document.getElementById('songCountLabel'),
+                searchInput: document.getElementById('searchInput'),
+                drawer: document.getElementById('setlistDrawer'),
+                drawerBackdrop: document.getElementById('drawerBackdrop'),
+                modalBackdrop: document.getElementById('songModalBackdrop'),
+                modalTitle: document.getElementById('modalTitle'),
+                songForm: document.getElementById('songForm'),
+                inputTitle: document.getElementById('inputTitle'),
+                inputArtist: document.getElementById('inputArtist'),
+                inputCategory: document.getElementById('inputCategory'),
+                inputKey: document.getElementById('inputKey'),
+                inputCapo: document.getElementById('inputCapo'),
+                inputBpm: document.getElementById('inputBpm'),
+                inputNotes: document.getElementById('inputNotes'),
+                inputContent: document.getElementById('inputContent'),
+                playIcon: document.getElementById('playIcon'),
+                pauseIcon: document.getElementById('pauseIcon'),
+                speedSlider: document.getElementById('speedSlider'),
+                speedValue: document.getElementById('speedValue'),
+                toast: document.getElementById('toast'),
+                snowCanvas: document.getElementById('snowCanvas'),
+                snowToggleBtn: document.getElementById('snowToggleBtn'),
+                themeIconSun: document.getElementById('themeIconSun'),
+                themeIconMoon: document.getElementById('themeIconMoon')
+            };
+
+            let toastTimer = null;
+            function showToast(msg) {
+                el.toast.textContent = msg;
+                el.toast.classList.add('show');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => el.toast.classList.remove('show'), 2200);
+            }
+
+            function getCurrentSong() {
+                return songs.find(s => s.id === currentSongId) || songs[0] || null;
+            }
+
+            function renderCurrentSong() {
+                const song = getCurrentSong();
+                if (!song) return;
+
+                const useFlats = shouldUseFlats(song.key, transposeSteps);
+                const transposedKey = transposeKeyLabel(song.key, transposeSteps);
+                const isChristmas = (song.category || 'Christmas') === 'Christmas';
+
+                el.songTitle.textContent = song.title;
+                el.songArtist.textContent = song.artist || 'Unknown Artist';
+                el.songCategoryBadge.textContent = song.category || 'Christmas';
+                el.songCategoryBadge.className = 'badge ' + (isChristmas ? 'cat-badge-christmas' : 'cat-badge-non');
+                el.songKeyBadge.textContent = `Key: ${transposedKey}`;
+                el.songCapoBadge.textContent = song.capo || 'No Capo';
+                if (song.bpm) {
+                    el.songBpmBadge.textContent = song.bpm;
+                    el.songBpmBadge.style.display = 'inline-flex';
+                } else {
+                    el.songBpmBadge.style.display = 'none';
+                }
+                el.songNotesBadge.textContent = song.notes || 'Tuning: E A D G B E';
+
+                el.transposeValue.textContent = transposeSteps === 0
+                    ? 'Original'
+                    : (transposeSteps > 0 ? `+${transposeSteps} (${transposedKey})` : `${transposeSteps} (${transposedKey})`);
+
+                el.sheetContent.style.fontSize = `${fontSize}px`;
+
+                const lines = (song.content || '').split('\n');
+                const uniqueChords = new Set();
+                const htmlParts = [];
+
+                for (const rawLine of lines) {
+                    if (rawLine.trim() === '') {
+                        htmlParts.push('<div class="sheet-line blank"></div>');
+                    } else if (isSectionHeader(rawLine)) {
+                        htmlParts.push(`<div class="sheet-line section">${escapeHtml(rawLine.trim())}</div>`);
+                    } else if (isChordLine(rawLine)) {
+                        htmlParts.push(`<div class="sheet-line chords">${formatAndTransposeChordLine(rawLine, transposeSteps, useFlats, uniqueChords)}</div>`);
+                    } else {
+                        htmlParts.push(`<div class="sheet-line lyrics">${escapeHtml(rawLine)}</div>`);
+                    }
+                }
+
+                el.sheetContent.innerHTML = htmlParts.join('');
+                el.uniqueChordsStrip.innerHTML = uniqueChords.size === 0
+                    ? '<span style="font-size:0.82rem;color:var(--text-secondary);">Tidak ada chord terdeteksi.</span>'
+                    : Array.from(uniqueChords).map(ch => `<span class="chord-chip">${escapeHtml(ch)}</span>`).join('');
+            }
+
+            function renderSongList() {
+                const query = (el.searchInput.value || '').trim().toLowerCase();
+                const filtered = songs.filter(s => {
+                    const cat = s.category || 'Christmas';
+                    const matchesCat = activeCategory === 'Semua' || cat === activeCategory;
+                    const matchesQuery = s.title.toLowerCase().includes(query) || (s.artist || '').toLowerCase().includes(query);
+                    return matchesCat && matchesQuery;
+                });
+
+                el.songCountLabel.textContent = `${filtered.length} / ${songs.length} lagu`;
+
+                if (filtered.length === 0) {
+                    el.songList.innerHTML = '<div style="text-align:center;padding:24px 12px;color:var(--text-secondary);font-size:0.86rem;">Lagu tidak ditemukan.</div>';
+                    return;
+                }
+
+                el.songList.innerHTML = filtered.map(song => {
+                    const activeClass = song.id === currentSongId ? 'active' : '';
+                    const isChristmas = (song.category || 'Christmas') === 'Christmas';
+                    const catBadge = `<span class="mini-badge ${isChristmas ? 'cat-badge-christmas' : 'cat-badge-non'}">${escapeHtml(song.category || 'Christmas')}</span>`;
+                    const capoText = song.capo && song.capo !== 'No Capo' && song.capo !== 'None'
+                        ? `<span class="mini-badge">${escapeHtml(song.capo)}</span>`
+                        : '';
+                    return `
+                        <div class="song-item ${activeClass}" data-id="${escapeHtml(song.id)}">
+                            <div class="song-item-info">
+                                <div class="song-item-title">${escapeHtml(song.title)}</div>
+                                <div class="song-item-meta">
+                                    <span>${escapeHtml(song.artist || 'Unknown')}</span>
+                                    ${catBadge}
+                                    <span class="mini-badge">Key ${escapeHtml(song.key || 'C')}</span>
+                                    ${capoText}
+                                </div>
+                            </div>
+                            <div class="song-item-actions">
+                                <button class="tiny-btn edit-song-btn" data-id="${escapeHtml(song.id)}" title="Edit lagu" aria-label="Edit ${escapeHtml(song.title)}">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20h9"></path>
+                                        <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                                    </svg>
+                                </button>
+                                <button class="tiny-btn danger delete-song-btn" data-id="${escapeHtml(song.id)}" title="Hapus lagu" aria-label="Hapus ${escapeHtml(song.title)}">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="3 6 5 6 21 6"></polyline>
+                                        <path d="M19 6l-1 14H6L5 6"></path>
+                                        <path d="M10 11v6M14 11v6"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            // =================================================================
+            // 5. BULLETPROOF AUTO-SCROLL (iPad Safari Delta-Time Accumulator)
+            // =================================================================
+            function startAutoScroll() {
+                if (isScrolling) return;
+                isScrolling = true;
+                lastFrameTime = performance.now();
+                scrollAccumulator = 0;
+                el.playIcon.style.display = 'none';
+                el.pauseIcon.style.display = 'block';
+
+                function step(now) {
+                    if (!isScrolling) return;
+                    const dt = Math.min((now - lastFrameTime) / 1000, 0.1);
+                    lastFrameTime = now;
+
+                    // Accumulate fractional pixels so slow speeds (0.3x) glide smoothly on iPad Safari
+                    scrollAccumulator += scrollSpeed * 28 * dt;
+                    if (scrollAccumulator >= 1) {
+                        const move = Math.floor(scrollAccumulator);
+                        scrollAccumulator -= move;
+                        window.scrollTo({ top: window.scrollY + move, behavior: 'auto' });
+                    }
+
+                    const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+                    if (window.scrollY >= maxScroll - 2) {
+                        stopAutoScroll();
+                        showToast('Selesai — akhir lagu');
+                        return;
+                    }
+                    scrollRafId = requestAnimationFrame(step);
+                }
+                scrollRafId = requestAnimationFrame(step);
+            }
+
+            function stopAutoScroll() {
+                isScrolling = false;
+                lastFrameTime = null;
+                scrollAccumulator = 0;
+                if (scrollRafId !== null) {
+                    cancelAnimationFrame(scrollRafId);
+                    scrollRafId = null;
+                }
+                el.playIcon.style.display = 'block';
+                el.pauseIcon.style.display = 'none';
+            }
+
+            function toggleAutoScroll() {
+                if (isScrolling) stopAutoScroll();
+                else startAutoScroll();
+            }
+
+            // =================================================================
+            // 6. THEME, DRAWER & MODAL HELPERS
+            // =================================================================
+            function applyTheme(theme, persist = true) {
+                document.documentElement.setAttribute('data-theme', theme);
+                el.themeIconSun.style.display = theme === 'light' ? 'none' : 'block';
+                el.themeIconMoon.style.display = theme === 'light' ? 'block' : 'none';
+                if (persist) savePrefs();
+            }
+
+            function openDrawer() {
+                el.drawer.classList.add('open');
+                el.drawerBackdrop.classList.add('open');
+            }
+
+            function closeDrawer() {
+                el.drawer.classList.remove('open');
+                el.drawerBackdrop.classList.remove('open');
+            }
+
+            function openSongModal(songToEdit = null) {
+                editingSongId = songToEdit ? songToEdit.id : null;
+                el.modalTitle.textContent = songToEdit ? 'Edit Lagu' : 'Tambah Lagu Baru';
+                el.inputTitle.value = songToEdit ? songToEdit.title : '';
+                el.inputArtist.value = songToEdit ? (songToEdit.artist || '') : '';
+                el.inputCategory.value = songToEdit ? (songToEdit.category || 'Christmas') : 'Christmas';
+                el.inputKey.value = songToEdit ? (songToEdit.key || 'C') : 'C';
+                el.inputCapo.value = songToEdit ? (songToEdit.capo || 'No Capo') : 'No Capo';
+                el.inputBpm.value = songToEdit ? (songToEdit.bpm || '') : '';
+                el.inputNotes.value = songToEdit ? (songToEdit.notes || 'Tuning: E A D G B E') : 'Tuning: E A D G B E';
+                el.inputContent.value = songToEdit ? (songToEdit.content || '') : '';
+                el.modalBackdrop.classList.add('open');
+                setTimeout(() => el.inputTitle.focus(), 80);
+            }
+
+            function closeSongModal() {
+                el.modalBackdrop.classList.remove('open');
+                editingSongId = null;
+            }
+
+            // =================================================================
+            // 7. SUBTLE SNOWFALL CANVAS
+            // =================================================================
+            const snowCtx = el.snowCanvas.getContext('2d');
+            let flakes = [];
+
+            function initSnow() {
+                const w = el.snowCanvas.width = window.innerWidth;
+                const h = el.snowCanvas.height = window.innerHeight;
+                const count = Math.min(48, Math.floor((w * h) / 26000));
+                flakes = Array.from({ length: count }, () => ({
+                    x: Math.random() * w,
+                    y: Math.random() * h,
+                    r: 0.9 + Math.random() * 2.0,
+                    vy: 0.25 + Math.random() * 0.55,
+                    vx: -0.25 + Math.random() * 0.5,
+                    alpha: 0.25 + Math.random() * 0.55
+                }));
+            }
+
+            function animateSnow() {
+                const w = el.snowCanvas.width, h = el.snowCanvas.height;
+                snowCtx.clearRect(0, 0, w, h);
+                if (snowEnabled) {
+                    const color = getComputedStyle(document.documentElement).getPropertyValue('--snow-color').trim() || '#fff';
+                    snowCtx.fillStyle = color;
+                    for (const f of flakes) {
+                        f.y += f.vy; f.x += f.vx;
+                        if (f.y > h + 5) { f.y = -5; f.x = Math.random() * w; }
+                        if (f.x > w + 5) f.x = -5;
+                        if (f.x < -5) f.x = w + 5;
+                        snowCtx.globalAlpha = f.alpha;
+                        snowCtx.beginPath();
+                        snowCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                        snowCtx.fill();
+                    }
+                    snowCtx.globalAlpha = 1;
+                }
+                requestAnimationFrame(animateSnow);
+            }
+
+            function updateSnowUI() {
+                el.snowCanvas.classList.toggle('hidden', !snowEnabled);
+                el.snowToggleBtn.classList.toggle('active', snowEnabled);
+            }
+
+            // =================================================================
+            // 8. EVENT LISTENERS
+            // =================================================================
+            document.getElementById('openDrawerBtn').addEventListener('click', openDrawer);
+            document.getElementById('closeDrawerBtn').addEventListener('click', closeDrawer);
+            el.drawerBackdrop.addEventListener('click', closeDrawer);
+
+            document.querySelectorAll('.cat-tab').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.cat-tab').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    activeCategory = btn.dataset.cat;
+                    renderSongList();
+                });
+            });
+
+            el.snowToggleBtn.addEventListener('click', () => {
+                snowEnabled = !snowEnabled;
+                updateSnowUI();
+                savePrefs();
+            });
+
+            document.getElementById('themeToggleBtn').addEventListener('click', () => {
+                const cur = document.documentElement.getAttribute('data-theme') || 'dark';
+                applyTheme(cur === 'dark' ? 'light' : 'dark');
+            });
+
+            el.searchInput.addEventListener('input', renderSongList);
+            document.getElementById('addSongBtn').addEventListener('click', () => openSongModal(null));
+            document.getElementById('editCurrentSongBtn').addEventListener('click', () => {
+                const s = getCurrentSong();
+                if (s) openSongModal(s);
+            });
+            document.getElementById('closeModalBtn').addEventListener('click', closeSongModal);
+            document.getElementById('cancelModalBtn').addEventListener('click', closeSongModal);
+            el.modalBackdrop.addEventListener('click', (e) => { if (e.target === el.modalBackdrop) closeSongModal(); });
+
+            el.songForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const title = el.inputTitle.value.trim();
+                const content = el.inputContent.value;
+                if (!title || !content.trim()) return;
+
+                const data = {
+                    title,
+                    artist: el.inputArtist.value.trim() || 'Unknown Artist',
+                    category: el.inputCategory.value || 'Christmas',
+                    key: el.inputKey.value.trim() || 'C',
+                    capo: el.inputCapo.value.trim() || 'No Capo',
+                    bpm: el.inputBpm.value.trim() || '',
+                    notes: el.inputNotes.value.trim() || 'Tuning: E A D G B E',
+                    content
+                };
+
+                if (editingSongId) {
+                    const idx = songs.findIndex(s => s.id === editingSongId);
+                    if (idx !== -1) {
+                        songs[idx] = { ...songs[idx], ...data };
+                        currentSongId = songs[idx].id;
+                        showToast('Lagu diperbarui');
+                    }
+                } else {
+                    const newSong = { id: 'song-' + Date.now(), ...data };
+                    songs.unshift(newSong);
+                    currentSongId = newSong.id;
+                    transposeSteps = 0;
+                    showToast('Lagu ditambahkan');
+                }
+
+                saveSongs();
+                renderSongList();
+                renderCurrentSong();
+                closeSongModal();
+                closeDrawer();
+                window.scrollTo({ top: 0, behavior: 'auto' });
+            });
+
+            el.songList.addEventListener('click', (e) => {
+                const editBtn = e.target.closest('.edit-song-btn');
+                if (editBtn) {
+                    e.stopPropagation();
+                    const song = songs.find(s => s.id === editBtn.dataset.id);
+                    if (song) openSongModal(song);
+                    return;
+                }
+                const delBtn = e.target.closest('.delete-song-btn');
+                if (delBtn) {
+                    e.stopPropagation();
+                    const id = delBtn.dataset.id;
+                    if (songs.length <= 1) { showToast('Minimal harus ada 1 lagu'); return; }
+                    songs = songs.filter(s => s.id !== id);
+                    if (currentSongId === id) { currentSongId = songs[0].id; transposeSteps = 0; }
+                    saveSongs();
+                    renderSongList();
+                    renderCurrentSong();
+                    showToast('Lagu dihapus');
+                    return;
+                }
+                const item = e.target.closest('.song-item');
+                if (item) {
+                    stopAutoScroll();
+                    currentSongId = item.dataset.id;
+                    transposeSteps = 0;
+                    renderSongList();
+                    renderCurrentSong();
+                    closeDrawer();
+                    window.scrollTo({ top: 0, behavior: 'auto' });
+                }
+            });
+
+            document.getElementById('resetDefaultsBtn').addEventListener('click', () => {
+                stopAutoScroll();
+                songs = JSON.parse(JSON.stringify(DEFAULT_SONGS));
+                currentSongId = songs[0].id;
+                transposeSteps = 0;
+                saveSongs();
+                renderSongList();
+                renderCurrentSong();
+                showToast('Setlist dikembalikan ke default');
+            });
+
+            document.getElementById('transposeDownBtn').addEventListener('click', () => {
+                transposeSteps = Math.max(-11, transposeSteps - 1);
+                renderCurrentSong();
+            });
+            document.getElementById('transposeUpBtn').addEventListener('click', () => {
+                transposeSteps = Math.min(11, transposeSteps + 1);
+                renderCurrentSong();
+            });
+            document.getElementById('transposeResetBtn').addEventListener('click', () => {
+                transposeSteps = 0;
+                renderCurrentSong();
+            });
+
+            document.getElementById('fontDownBtn').addEventListener('click', () => {
+                fontSize = Math.max(12, fontSize - 1);
+                renderCurrentSong();
+                savePrefs();
+            });
+            document.getElementById('fontUpBtn').addEventListener('click', () => {
+                fontSize = Math.min(28, fontSize + 1);
+                renderCurrentSong();
+                savePrefs();
+            });
+
+            document.getElementById('autoScrollBtn').addEventListener('click', toggleAutoScroll);
+            el.speedSlider.addEventListener('input', (e) => {
+                scrollSpeed = parseFloat(e.target.value);
+                el.speedValue.textContent = scrollSpeed.toFixed(1) + 'x';
+            });
+            document.getElementById('scrollTopBtn').addEventListener('click', () => {
+                stopAutoScroll();
+                window.scrollTo({ top: 0, behavior: 'auto' });
+            });
+
+            window.addEventListener('keydown', (e) => {
+                if (e.code !== 'Space') return;
+                const tag = (e.target.tagName || '').toLowerCase();
+                if (tag === 'input' || tag === 'textarea' || e.target.isContentEditable) return;
+                if (el.modalBackdrop.classList.contains('open')) return;
+                e.preventDefault();
+                toggleAutoScroll();
+            });
+
+            window.addEventListener('resize', initSnow);
+
+            // =================================================================
+            // 9. BOOTSTRAP
+            // =================================================================
+            loadPrefs();
+            updateSnowUI();
+            renderSongList();
+            renderCurrentSong();
+            initSnow();
+            animateSnow();
+        })();
+    </script>
+</body>
+</html>
